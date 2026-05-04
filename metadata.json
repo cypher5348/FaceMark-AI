@@ -1,0 +1,6 @@
+{
+  "name": "FaceMark AI",
+  "description": "An intelligent facial recognition attendance system replacing manual logs with real-time biometric verification.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["facial-recognition", "attendance-tracking", "data-export"]
+}
